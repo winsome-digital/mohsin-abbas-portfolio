@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://mohsin-abbas-dev.vercel.app/sitemap.xml
