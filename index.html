@@ -591,6 +591,13 @@
  .hero-pills{position:static!important;display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:14px}
  .hero-pill{position:static!important}
 }
+
+/* wide laptop fix */
+.laptop{grid-column:1/-1;width:100%;max-width:980px;margin:36px auto 10px}
+.laptop-screen{min-height:300px;display:flex;flex-direction:column;justify-content:center;padding:44px}
+.laptop-screen b{font-size:44px}
+.laptop-screen span{font-size:18px}
+@media(max-width:1024px){.links{display:none!important}.laptop-screen{min-height:220px;padding:30px}.laptop-screen b{font-size:32px}}
 </style>
 </head>
 <body>
